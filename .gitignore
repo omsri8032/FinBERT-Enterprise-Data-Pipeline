@@ -1,0 +1,33 @@
+# Environment variables
+.env
+
+# MacOS files
+.DS_Store
+
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Project Data (Do not upload 10k+ articles or DB dumps to GitHub)
+reuters/
+reuters_sentiment_data.csv
+Project-1/reuters_sentiment_data.csv
+output/charts/
+!output/charts/.gitkeep
+
+# IDEs
+.idea/
+.vscode/
+
+# Tableau Logs
+*.twb.bak
+*.twbr
